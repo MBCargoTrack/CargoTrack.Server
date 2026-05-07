@@ -1,0 +1,72 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5DCBF621-0AF4-41EF-9DEB-5B2E6881AC05}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{2D203B43-072D-4B68-9955-F2E132404129}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D2880297-8E8E-4441-BDBE-0668BC1A2B88}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTrack.Server.AppHost", "src\CargoTrack.Server.AppHost\CargoTrack.Server.AppHost.csproj", "{FBA70478-DDB6-1971-9E09-5957472A25B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTrack.Server.Application", "src\CargoTrack.Server.Application\CargoTrack.Server.Application.csproj", "{0A85AB43-6ED6-5806-AFB7-82110328EB63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTrack.Server.Domain", "src\CargoTrack.Server.Domain\CargoTrack.Server.Domain.csproj", "{59EA20FC-2B82-683F-D2B2-A9A6FDF45DF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTrack.Server.Infrastructure", "src\CargoTrack.Server.Infrastructure\CargoTrack.Server.Infrastructure.csproj", "{9BC11BBD-0377-4EA5-0650-66AB1A28D881}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTrack.Server.ServiceDefaults", "src\CargoTrack.Server.ServiceDefaults\CargoTrack.Server.ServiceDefaults.csproj", "{D73ED929-4435-0A0D-3271-2EB27CC21B4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CargoTrack.Server.WebAPI", "src\CargoTrack.Server.WebAPI\CargoTrack.Server.WebAPI.csproj", "{F67762EA-E974-B1C7-6EA4-60EC6D108FAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBA70478-DDB6-1971-9E09-5957472A25B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBA70478-DDB6-1971-9E09-5957472A25B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBA70478-DDB6-1971-9E09-5957472A25B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBA70478-DDB6-1971-9E09-5957472A25B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A85AB43-6ED6-5806-AFB7-82110328EB63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A85AB43-6ED6-5806-AFB7-82110328EB63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A85AB43-6ED6-5806-AFB7-82110328EB63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A85AB43-6ED6-5806-AFB7-82110328EB63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59EA20FC-2B82-683F-D2B2-A9A6FDF45DF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59EA20FC-2B82-683F-D2B2-A9A6FDF45DF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59EA20FC-2B82-683F-D2B2-A9A6FDF45DF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59EA20FC-2B82-683F-D2B2-A9A6FDF45DF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BC11BBD-0377-4EA5-0650-66AB1A28D881}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BC11BBD-0377-4EA5-0650-66AB1A28D881}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BC11BBD-0377-4EA5-0650-66AB1A28D881}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BC11BBD-0377-4EA5-0650-66AB1A28D881}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D73ED929-4435-0A0D-3271-2EB27CC21B4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D73ED929-4435-0A0D-3271-2EB27CC21B4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D73ED929-4435-0A0D-3271-2EB27CC21B4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D73ED929-4435-0A0D-3271-2EB27CC21B4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F67762EA-E974-B1C7-6EA4-60EC6D108FAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F67762EA-E974-B1C7-6EA4-60EC6D108FAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F67762EA-E974-B1C7-6EA4-60EC6D108FAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F67762EA-E974-B1C7-6EA4-60EC6D108FAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FBA70478-DDB6-1971-9E09-5957472A25B3} = {5DCBF621-0AF4-41EF-9DEB-5B2E6881AC05}
+		{0A85AB43-6ED6-5806-AFB7-82110328EB63} = {5DCBF621-0AF4-41EF-9DEB-5B2E6881AC05}
+		{59EA20FC-2B82-683F-D2B2-A9A6FDF45DF2} = {5DCBF621-0AF4-41EF-9DEB-5B2E6881AC05}
+		{9BC11BBD-0377-4EA5-0650-66AB1A28D881} = {5DCBF621-0AF4-41EF-9DEB-5B2E6881AC05}
+		{D73ED929-4435-0A0D-3271-2EB27CC21B4B} = {5DCBF621-0AF4-41EF-9DEB-5B2E6881AC05}
+		{F67762EA-E974-B1C7-6EA4-60EC6D108FAF} = {5DCBF621-0AF4-41EF-9DEB-5B2E6881AC05}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D85FBFE3-B66E-498A-A94C-283F76198371}
+	EndGlobalSection
+EndGlobal
